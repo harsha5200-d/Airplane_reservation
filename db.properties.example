@@ -1,0 +1,14 @@
+jdbc.driver=com.mysql.cj.jdbc.Driver
+jdbc.url=jdbc:mysql://localhost:3306/airline_reservation?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
+jdbc.username=root
+jdbc.password=your_password
+
+# HikariCP connection pool
+pool.maxSize=10
+pool.minIdle=2
+pool.connectionTimeoutMs=30000
+pool.idleTimeoutMs=600000
+pool.maxLifetimeMs=1800000
+
+# Admin panel PIN (default: admin123)
+admin.pin=admin123
